@@ -130,6 +130,11 @@ main { padding: 0 clamp(1.25rem, 5vw, 4rem); max-width: 1100px; margin: 0 auto; 
   transition: transform .2s, border-color .2s;
 }
 .project:hover { transform: translateY(-4px); border-color: var(--purple); }
+.project-img {
+  width: 100%; aspect-ratio: 16 / 10; object-fit: cover;
+  border-radius: 10px; margin-bottom: 1rem;
+  border: 1px solid rgba(255, 255, 255, .08); background: var(--bg-2);
+}
 .project .kind { font-family: var(--font-mono); font-size: .75rem; color: var(--pink); text-transform: uppercase; letter-spacing: .08em; }
 .project h3 { margin: .4rem 0 .5rem; font-size: 1.15rem; }
 .project p { color: var(--muted); font-size: .95rem; flex: 1; }
